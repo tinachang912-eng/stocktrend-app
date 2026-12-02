@@ -1,6 +1,6 @@
 {
   "symbol": "00878",
-  "total_days": 21,
+  "total_days": 22,
   "history": [
     {
       "date": "2026-11-02",
@@ -232,31 +232,42 @@
       "dealers": 1299,
       "institutional_total": 5649,
       "ma60": 31.47
+    },
+    {
+      "date": "2026-12-01",
+      "close_price": 29.97,
+      "change": 0.13,
+      "volume": 41985710.0,
+      "foreign_investors": -326,
+      "investment_trust": 1112,
+      "dealers": 394,
+      "institutional_total": 1180,
+      "ma60": 31.41
     }
   ],
   "indicators": {
-    "ma5": 29.61,
-    "ma20": 31.31,
-    "ma60": 31.47,
+    "ma5": 29.44,
+    "ma20": 31.11,
+    "ma60": 31.41,
     "high_30": 34.8,
     "low_30": 28.03,
-    "bias_5": 0.78,
-    "bias_20": -4.69,
-    "bias_60": -5.18
+    "bias_5": 1.8,
+    "bias_20": -3.66,
+    "bias_60": -4.58
   },
   "institutional": {
-    "foreign_30d_net": -100660,
-    "trust_30d_net": -24817,
-    "dealers_30d_net": -1823,
-    "total_30d_net": -127300,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": 3,
-    "dealers_consecutive_days": 3,
-    "foreign_latest_net": 4133,
-    "trust_latest_net": 217,
-    "dealers_latest_net": 1299,
-    "total_latest_net": 5649,
-    "institutional_sentiment": "三大法人同步買超（多方強烈共識）",
-    "analysis": "外資近 30 個營業日累計淨賣超 100,660 張，最新單日呈現連續 1 日買超 (4,133 張)。本土投信近 30 日累計淨賣超 24,817 張，最新呈現連續 3 日買超 (217 張)。三大法人近 30 日合計淨賣超 127,300 張（自營商累計淨額 -1,823 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
+    "foreign_30d_net": -100986,
+    "trust_30d_net": -23705,
+    "dealers_30d_net": -1429,
+    "total_30d_net": -126120,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": 4,
+    "dealers_consecutive_days": 4,
+    "foreign_latest_net": -326,
+    "trust_latest_net": 1112,
+    "dealers_latest_net": 394,
+    "total_latest_net": 1180,
+    "institutional_sentiment": "土洋對作（投信積極護盤承接）",
+    "analysis": "外資近 30 個營業日累計淨賣超 100,986 張，最新單日呈現連續 1 日賣超 (326 張)。本土投信近 30 日累計淨賣超 23,705 張，最新呈現連續 4 日買超 (1,112 張)。三大法人近 30 日合計淨賣超 126,120 張（自營商累計淨額 -1,429 張）。呈現典型「土洋對作」格局，外資調節賣壓由內資投信逢低承接，短線震盪劇烈，宜以月線作為關鍵防守點。"
   }
 }

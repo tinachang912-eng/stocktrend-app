@@ -1,6 +1,6 @@
 {
   "symbol": "2882",
-  "total_days": 21,
+  "total_days": 22,
   "history": [
     {
       "date": "2026-11-02",
@@ -232,31 +232,42 @@
       "dealers": 2873,
       "institutional_total": 11014,
       "ma60": 107.66
+    },
+    {
+      "date": "2026-12-01",
+      "close_price": 104.0,
+      "change": -0.5,
+      "volume": 74190320.0,
+      "foreign_investors": -3842,
+      "investment_trust": -690,
+      "dealers": 1470,
+      "institutional_total": -3062,
+      "ma60": 107.5
     }
   ],
   "indicators": {
-    "ma5": 103.2,
-    "ma20": 107.25,
-    "ma60": 107.66,
+    "ma5": 103.1,
+    "ma20": 106.8,
+    "ma60": 107.5,
     "high_30": 116.0,
     "low_30": 95.0,
-    "bias_5": 1.26,
-    "bias_20": -2.56,
-    "bias_60": -2.94
+    "bias_5": 0.87,
+    "bias_20": -2.62,
+    "bias_60": -3.26
   },
   "institutional": {
-    "foreign_30d_net": -1908,
-    "trust_30d_net": -178,
-    "dealers_30d_net": -426,
-    "total_30d_net": -2512,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": 1,
-    "dealers_consecutive_days": 1,
-    "foreign_latest_net": 5696,
-    "trust_latest_net": 2445,
-    "dealers_latest_net": 2873,
-    "total_latest_net": 11014,
-    "institutional_sentiment": "三大法人同步買超（多方強烈共識）",
-    "analysis": "外資近 30 個營業日累計淨賣超 1,908 張，最新單日呈現連續 1 日買超 (5,696 張)。本土投信近 30 日累計淨賣超 178 張，最新呈現連續 1 日買超 (2,445 張)。三大法人近 30 日合計淨賣超 2,512 張（自營商累計淨額 -426 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
+    "foreign_30d_net": -5750,
+    "trust_30d_net": -868,
+    "dealers_30d_net": 1044,
+    "total_30d_net": -5574,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -1,
+    "dealers_consecutive_days": 2,
+    "foreign_latest_net": -3842,
+    "trust_latest_net": -690,
+    "dealers_latest_net": 1470,
+    "total_latest_net": -3062,
+    "institutional_sentiment": "波段主力籌碼持續外流",
+    "analysis": "外資近 30 個營業日累計淨賣超 5,750 張，最新單日呈現連續 1 日賣超 (3,842 張)。本土投信近 30 日累計淨賣超 868 張，最新呈現連續 1 日賣超 (690 張)。三大法人近 30 日合計淨賣超 5,574 張（自營商累計淨額 +1,044 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }
