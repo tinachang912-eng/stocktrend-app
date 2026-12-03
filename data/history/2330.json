@@ -1,6 +1,6 @@
 {
   "symbol": "2330",
-  "total_days": 22,
+  "total_days": 24,
   "history": [
     {
       "date": "2026-11-02",
@@ -243,31 +243,53 @@
       "dealers": -242,
       "institutional_total": 48,
       "ma60": 2219.09
+    },
+    {
+      "date": "2026-12-02",
+      "close_price": 2310.0,
+      "change": 30.0,
+      "volume": 30189343.0,
+      "foreign_investors": 1982,
+      "investment_trust": -290,
+      "dealers": 1050,
+      "institutional_total": 2742,
+      "ma60": 2223.04
+    },
+    {
+      "date": "2026-12-03",
+      "close_price": 2315.0,
+      "change": 5.0,
+      "volume": 25137280.0,
+      "foreign_investors": -835,
+      "investment_trust": 151,
+      "dealers": -241,
+      "institutional_total": -925,
+      "ma60": 2226.88
     }
   ],
   "indicators": {
-    "ma5": 2207.0,
-    "ma20": 2209.75,
-    "ma60": 2219.09,
+    "ma5": 2273.0,
+    "ma20": 2216.0,
+    "ma60": 2226.88,
     "high_30": 2395.0,
     "low_30": 2000.0,
-    "bias_5": 3.31,
-    "bias_20": 3.18,
-    "bias_60": 2.74
+    "bias_5": 1.85,
+    "bias_20": 4.47,
+    "bias_60": 3.96
   },
   "institutional": {
-    "foreign_30d_net": -38712,
-    "trust_30d_net": -5289,
-    "dealers_30d_net": -5444,
-    "total_30d_net": -49445,
-    "foreign_consecutive_days": 3,
-    "trust_consecutive_days": -1,
+    "foreign_30d_net": -37565,
+    "trust_30d_net": -5428,
+    "dealers_30d_net": -4635,
+    "total_30d_net": -47628,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": 1,
     "dealers_consecutive_days": -1,
-    "foreign_latest_net": 1084,
-    "trust_latest_net": -794,
-    "dealers_latest_net": -242,
-    "total_latest_net": 48,
-    "institutional_sentiment": "外資主導回補（投信高檔獲利調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 38,712 張，最新單日呈現連續 3 日買超 (1,084 張)。本土投信近 30 日累計淨賣超 5,289 張，最新呈現連續 1 日賣超 (794 張)。三大法人近 30 日合計淨賣超 49,445 張（自營商累計淨額 -5,444 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
+    "foreign_latest_net": -835,
+    "trust_latest_net": 151,
+    "dealers_latest_net": -241,
+    "total_latest_net": -925,
+    "institutional_sentiment": "土洋對作（投信積極護盤承接）",
+    "analysis": "外資近 30 個營業日累計淨賣超 37,565 張，最新單日呈現連續 1 日賣超 (835 張)。本土投信近 30 日累計淨賣超 5,428 張，最新呈現連續 1 日買超 (151 張)。三大法人近 30 日合計淨賣超 47,628 張（自營商累計淨額 -4,635 張）。呈現典型「土洋對作」格局，外資調節賣壓由內資投信逢低承接，短線震盪劇烈，宜以月線作為關鍵防守點。"
   }
 }
