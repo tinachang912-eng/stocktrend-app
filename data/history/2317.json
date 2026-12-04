@@ -1,6 +1,6 @@
 {
   "symbol": "2317",
-  "total_days": 24,
+  "total_days": 25,
   "history": [
     {
       "date": "2026-11-02",
@@ -265,31 +265,42 @@
       "dealers": 933,
       "institutional_total": 3631,
       "ma60": 227.88
+    },
+    {
+      "date": "2026-12-04",
+      "close_price": 223.0,
+      "change": -5.0,
+      "volume": 23049416.0,
+      "foreign_investors": -1358,
+      "investment_trust": -655,
+      "dealers": 42,
+      "institutional_total": -1971,
+      "ma60": 227.68
     }
   ],
   "indicators": {
-    "ma5": 225.0,
-    "ma20": 224.88,
-    "ma60": 227.88,
+    "ma5": 225.8,
+    "ma20": 224.8,
+    "ma60": 227.68,
     "high_30": 251.0,
     "low_30": 206.0,
-    "bias_5": 1.33,
-    "bias_20": 1.39,
-    "bias_60": 0.05
+    "bias_5": -1.24,
+    "bias_20": -0.8,
+    "bias_60": -2.06
   },
   "institutional": {
-    "foreign_30d_net": -37196,
-    "trust_30d_net": -6063,
-    "dealers_30d_net": -8376,
-    "total_30d_net": -51635,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": -1,
-    "dealers_consecutive_days": 1,
-    "foreign_latest_net": 2848,
-    "trust_latest_net": -150,
-    "dealers_latest_net": 933,
-    "total_latest_net": 3631,
-    "institutional_sentiment": "外資主導回補（投信高檔獲利調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 37,196 張，最新單日呈現連續 1 日買超 (2,848 張)。本土投信近 30 日累計淨賣超 6,063 張，最新呈現連續 1 日賣超 (150 張)。三大法人近 30 日合計淨賣超 51,635 張（自營商累計淨額 -8,376 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
+    "foreign_30d_net": -38554,
+    "trust_30d_net": -6718,
+    "dealers_30d_net": -8334,
+    "total_30d_net": -53606,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -2,
+    "dealers_consecutive_days": 2,
+    "foreign_latest_net": -1358,
+    "trust_latest_net": -655,
+    "dealers_latest_net": 42,
+    "total_latest_net": -1971,
+    "institutional_sentiment": "波段主力籌碼持續外流",
+    "analysis": "外資近 30 個營業日累計淨賣超 38,554 張，最新單日呈現連續 1 日賣超 (1,358 張)。本土投信近 30 日累計淨賣超 6,718 張，最新呈現連續 2 日賣超 (655 張)。三大法人近 30 日合計淨賣超 53,606 張（自營商累計淨額 -8,334 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }

@@ -1,6 +1,6 @@
 {
   "symbol": "00919",
-  "total_days": 24,
+  "total_days": 25,
   "history": [
     {
       "date": "2026-11-02",
@@ -265,31 +265,42 @@
       "dealers": -2396,
       "institutional_total": -1329,
       "ma60": 29.88
+    },
+    {
+      "date": "2026-12-04",
+      "close_price": 28.05,
+      "change": -0.6,
+      "volume": 195194272.0,
+      "foreign_investors": -19204,
+      "investment_trust": -573,
+      "dealers": -4161,
+      "institutional_total": -23938,
+      "ma60": 29.8
     }
   ],
   "indicators": {
-    "ma5": 28.77,
-    "ma20": 29.52,
-    "ma60": 29.88,
+    "ma5": 28.64,
+    "ma20": 29.42,
+    "ma60": 29.8,
     "high_30": 32.48,
     "low_30": 27.12,
-    "bias_5": -0.42,
-    "bias_20": -2.95,
-    "bias_60": -4.12
+    "bias_5": -2.06,
+    "bias_20": -4.66,
+    "bias_60": -5.87
   },
   "institutional": {
-    "foreign_30d_net": -84637,
-    "trust_30d_net": -20019,
-    "dealers_30d_net": -19470,
-    "total_30d_net": -124126,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": -1,
-    "dealers_consecutive_days": -7,
-    "foreign_latest_net": 3163,
-    "trust_latest_net": -2096,
-    "dealers_latest_net": -2396,
-    "total_latest_net": -1329,
-    "institutional_sentiment": "外資主導回補（投信高檔獲利調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 84,637 張，最新單日呈現連續 1 日買超 (3,163 張)。本土投信近 30 日累計淨賣超 20,019 張，最新呈現連續 1 日賣超 (2,096 張)。三大法人近 30 日合計淨賣超 124,126 張（自營商累計淨額 -19,470 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
+    "foreign_30d_net": -103841,
+    "trust_30d_net": -20592,
+    "dealers_30d_net": -23631,
+    "total_30d_net": -148064,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -2,
+    "dealers_consecutive_days": -8,
+    "foreign_latest_net": -19204,
+    "trust_latest_net": -573,
+    "dealers_latest_net": -4161,
+    "total_latest_net": -23938,
+    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
+    "analysis": "外資近 30 個營業日累計淨賣超 103,841 張，最新單日呈現連續 1 日賣超 (19,204 張)。本土投信近 30 日累計淨賣超 20,592 張，最新呈現連續 2 日賣超 (573 張)。三大法人近 30 日合計淨賣超 148,064 張（自營商累計淨額 -23,631 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }

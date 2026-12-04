@@ -1,6 +1,6 @@
 {
   "symbol": "3293",
-  "total_days": 24,
+  "total_days": 25,
   "history": [
     {
       "date": "2026-11-02",
@@ -265,17 +265,28 @@
       "dealers": 0,
       "institutional_total": 0,
       "ma60": 781.33
+    },
+    {
+      "date": "2026-12-04",
+      "close_price": 801.0,
+      "change": -15.0,
+      "volume": 1748.0,
+      "foreign_investors": 0,
+      "investment_trust": 0,
+      "dealers": 0,
+      "institutional_total": 0,
+      "ma60": 782.12
     }
   ],
   "indicators": {
-    "ma5": 808.4,
-    "ma20": 782.0,
-    "ma60": 781.33,
+    "ma5": 812.4,
+    "ma20": 785.25,
+    "ma60": 782.12,
     "high_30": 818.0,
     "low_30": 736.0,
-    "bias_5": 0.94,
-    "bias_20": 4.35,
-    "bias_60": 4.44
+    "bias_5": -1.4,
+    "bias_20": 2.01,
+    "bias_60": 2.41
   },
   "institutional": {
     "foreign_30d_net": 3,

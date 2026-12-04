@@ -1,6 +1,6 @@
 {
   "symbol": "3231",
-  "total_days": 24,
+  "total_days": 25,
   "history": [
     {
       "date": "2026-11-02",
@@ -265,31 +265,42 @@
       "dealers": 544,
       "institutional_total": 1226,
       "ma60": 164.88
+    },
+    {
+      "date": "2026-12-04",
+      "close_price": 164.0,
+      "change": -3.0,
+      "volume": 16184694.0,
+      "foreign_investors": -403,
+      "investment_trust": -427,
+      "dealers": 171,
+      "institutional_total": -659,
+      "ma60": 164.84
     }
   ],
   "indicators": {
-    "ma5": 165.6,
-    "ma20": 162.72,
-    "ma60": 164.88,
+    "ma5": 166.0,
+    "ma20": 162.93,
+    "ma60": 164.84,
     "high_30": 181.5,
     "low_30": 147.0,
-    "bias_5": 0.85,
-    "bias_20": 2.63,
-    "bias_60": 1.29
+    "bias_5": -1.2,
+    "bias_20": 0.66,
+    "bias_60": -0.51
   },
   "institutional": {
-    "foreign_30d_net": -17488,
-    "trust_30d_net": -6366,
-    "dealers_30d_net": -1600,
-    "total_30d_net": -25454,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": -2,
-    "dealers_consecutive_days": 2,
-    "foreign_latest_net": 946,
-    "trust_latest_net": -264,
-    "dealers_latest_net": 544,
-    "total_latest_net": 1226,
-    "institutional_sentiment": "外資主導回補（投信高檔獲利調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 17,488 張，最新單日呈現連續 1 日買超 (946 張)。本土投信近 30 日累計淨賣超 6,366 張，最新呈現連續 2 日賣超 (264 張)。三大法人近 30 日合計淨賣超 25,454 張（自營商累計淨額 -1,600 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
+    "foreign_30d_net": -17891,
+    "trust_30d_net": -6793,
+    "dealers_30d_net": -1429,
+    "total_30d_net": -26113,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -3,
+    "dealers_consecutive_days": 3,
+    "foreign_latest_net": -403,
+    "trust_latest_net": -427,
+    "dealers_latest_net": 171,
+    "total_latest_net": -659,
+    "institutional_sentiment": "波段主力籌碼持續外流",
+    "analysis": "外資近 30 個營業日累計淨賣超 17,891 張，最新單日呈現連續 1 日賣超 (403 張)。本土投信近 30 日累計淨賣超 6,793 張，最新呈現連續 3 日賣超 (427 張)。三大法人近 30 日合計淨賣超 26,113 張（自營商累計淨額 -1,429 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }

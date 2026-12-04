@@ -1,6 +1,6 @@
 {
   "symbol": "1301",
-  "total_days": 24,
+  "total_days": 25,
   "history": [
     {
       "date": "2026-11-02",
@@ -265,31 +265,42 @@
       "dealers": 163,
       "institutional_total": 1752,
       "ma60": 64.48
+    },
+    {
+      "date": "2026-12-04",
+      "close_price": 61.4,
+      "change": -1.6,
+      "volume": 13231816.0,
+      "foreign_investors": -1371,
+      "investment_trust": 86,
+      "dealers": 37,
+      "institutional_total": -1248,
+      "ma60": 64.36
     }
   ],
   "indicators": {
-    "ma5": 62.06,
-    "ma20": 63.58,
-    "ma60": 64.48,
+    "ma5": 62.32,
+    "ma20": 63.51,
+    "ma60": 64.36,
     "high_30": 73.1,
     "low_30": 56.1,
-    "bias_5": 1.51,
-    "bias_20": -0.91,
-    "bias_60": -2.3
+    "bias_5": -1.48,
+    "bias_20": -3.32,
+    "bias_60": -4.6
   },
   "institutional": {
-    "foreign_30d_net": -7639,
-    "trust_30d_net": -2466,
-    "dealers_30d_net": -2495,
-    "total_30d_net": -12600,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": 1,
-    "dealers_consecutive_days": 1,
-    "foreign_latest_net": 1350,
-    "trust_latest_net": 239,
-    "dealers_latest_net": 163,
-    "total_latest_net": 1752,
-    "institutional_sentiment": "三大法人同步買超（多方強烈共識）",
-    "analysis": "外資近 30 個營業日累計淨賣超 7,639 張，最新單日呈現連續 1 日買超 (1,350 張)。本土投信近 30 日累計淨賣超 2,466 張，最新呈現連續 1 日買超 (239 張)。三大法人近 30 日合計淨賣超 12,600 張（自營商累計淨額 -2,495 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
+    "foreign_30d_net": -9010,
+    "trust_30d_net": -2380,
+    "dealers_30d_net": -2458,
+    "total_30d_net": -13848,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": 2,
+    "dealers_consecutive_days": 2,
+    "foreign_latest_net": -1371,
+    "trust_latest_net": 86,
+    "dealers_latest_net": 37,
+    "total_latest_net": -1248,
+    "institutional_sentiment": "土洋對作（投信積極護盤承接）",
+    "analysis": "外資近 30 個營業日累計淨賣超 9,010 張，最新單日呈現連續 1 日賣超 (1,371 張)。本土投信近 30 日累計淨賣超 2,380 張，最新呈現連續 2 日買超 (86 張)。三大法人近 30 日合計淨賣超 13,848 張（自營商累計淨額 -2,458 張）。呈現典型「土洋對作」格局，外資調節賣壓由內資投信逢低承接，短線震盪劇烈，宜以月線作為關鍵防守點。"
   }
 }

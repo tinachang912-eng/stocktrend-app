@@ -1,6 +1,6 @@
 {
   "symbol": "3008",
-  "total_days": 24,
+  "total_days": 25,
   "history": [
     {
       "date": "2026-11-02",
@@ -265,31 +265,42 @@
       "dealers": 1,
       "institutional_total": 337,
       "ma60": 4590.42
+    },
+    {
+      "date": "2026-12-04",
+      "close_price": 4425.0,
+      "change": -225.0,
+      "volume": 1410687.0,
+      "foreign_investors": -183,
+      "investment_trust": -49,
+      "dealers": -13,
+      "institutional_total": -245,
+      "ma60": 4583.8
     }
   ],
   "indicators": {
-    "ma5": 4527.0,
-    "ma20": 4510.0,
-    "ma60": 4590.42,
+    "ma5": 4565.0,
+    "ma20": 4507.25,
+    "ma60": 4583.8,
     "high_30": 5490.0,
     "low_30": 3620.0,
-    "bias_5": 2.72,
-    "bias_20": 3.1,
-    "bias_60": 1.3
+    "bias_5": -3.07,
+    "bias_20": -1.82,
+    "bias_60": -3.46
   },
   "institutional": {
-    "foreign_30d_net": -867,
-    "trust_30d_net": -388,
-    "dealers_30d_net": -549,
-    "total_30d_net": -1804,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": 1,
-    "dealers_consecutive_days": 1,
-    "foreign_latest_net": 245,
-    "trust_latest_net": 91,
-    "dealers_latest_net": 1,
-    "total_latest_net": 337,
-    "institutional_sentiment": "三大法人同步買超（多方強烈共識）",
-    "analysis": "外資近 30 個營業日累計淨賣超 867 張，最新單日呈現連續 1 日買超 (245 張)。本土投信近 30 日累計淨賣超 388 張，最新呈現連續 1 日買超 (91 張)。三大法人近 30 日合計淨賣超 1,804 張（自營商累計淨額 -549 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
+    "foreign_30d_net": -1050,
+    "trust_30d_net": -437,
+    "dealers_30d_net": -562,
+    "total_30d_net": -2049,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -1,
+    "dealers_consecutive_days": -1,
+    "foreign_latest_net": -183,
+    "trust_latest_net": -49,
+    "dealers_latest_net": -13,
+    "total_latest_net": -245,
+    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
+    "analysis": "外資近 30 個營業日累計淨賣超 1,050 張，最新單日呈現連續 1 日賣超 (183 張)。本土投信近 30 日累計淨賣超 437 張，最新呈現連續 1 日賣超 (49 張)。三大法人近 30 日合計淨賣超 2,049 張（自營商累計淨額 -562 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }
