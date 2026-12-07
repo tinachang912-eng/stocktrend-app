@@ -1,6 +1,6 @@
 {
   "symbol": "3034",
-  "total_days": 25,
+  "total_days": 26,
   "history": [
     {
       "date": "2026-11-02",
@@ -276,31 +276,42 @@
       "dealers": -4,
       "institutional_total": -184,
       "ma60": 468.5
+    },
+    {
+      "date": "2026-12-07",
+      "close_price": 438.5,
+      "change": -10.5,
+      "volume": 1804222.0,
+      "foreign_investors": -70,
+      "investment_trust": 0,
+      "dealers": -26,
+      "institutional_total": -96,
+      "ma60": 467.35
     }
   ],
   "indicators": {
-    "ma5": 453.2,
-    "ma20": 452.4,
-    "ma60": 468.5,
+    "ma5": 449.6,
+    "ma20": 450.0,
+    "ma60": 467.35,
     "high_30": 571.0,
     "low_30": 416.5,
-    "bias_5": -0.93,
-    "bias_20": -0.75,
-    "bias_60": -4.16
+    "bias_5": -2.47,
+    "bias_20": -2.56,
+    "bias_60": -6.17
   },
   "institutional": {
-    "foreign_30d_net": -1311,
+    "foreign_30d_net": -1381,
     "trust_30d_net": -83,
-    "dealers_30d_net": -364,
-    "total_30d_net": -1758,
-    "foreign_consecutive_days": -1,
-    "trust_consecutive_days": -1,
-    "dealers_consecutive_days": -4,
-    "foreign_latest_net": -137,
-    "trust_latest_net": -43,
-    "dealers_latest_net": -4,
-    "total_latest_net": -184,
-    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 1,311 張，最新單日呈現連續 1 日賣超 (137 張)。本土投信近 30 日累計淨賣超 83 張，最新呈現連續 1 日賣超 (43 張)。三大法人近 30 日合計淨賣超 1,758 張（自營商累計淨額 -364 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
+    "dealers_30d_net": -390,
+    "total_30d_net": -1854,
+    "foreign_consecutive_days": -2,
+    "trust_consecutive_days": 0,
+    "dealers_consecutive_days": -5,
+    "foreign_latest_net": -70,
+    "trust_latest_net": 0,
+    "dealers_latest_net": -26,
+    "total_latest_net": -96,
+    "institutional_sentiment": "波段主力籌碼持續外流",
+    "analysis": "外資近 30 個營業日累計淨賣超 1,381 張，最新單日呈現連續 2 日賣超 (70 張)。本土投信近 30 日累計淨賣超 83 張，最新呈現單日買賣平衡 (0 張)。三大法人近 30 日合計淨賣超 1,854 張（自營商累計淨額 -390 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
   }
 }
