@@ -1,6 +1,6 @@
 {
   "symbol": "2330",
-  "total_days": 26,
+  "total_days": 27,
   "history": [
     {
       "date": "2026-11-02",
@@ -287,31 +287,42 @@
       "dealers": -862,
       "institutional_total": -6671,
       "ma60": 2224.81
+    },
+    {
+      "date": "2026-12-08",
+      "close_price": 2130.0,
+      "change": -10.0,
+      "volume": 39129002.0,
+      "foreign_investors": -945,
+      "investment_trust": -182,
+      "dealers": -140,
+      "institutional_total": -1267,
+      "ma60": 2221.3
     }
   ],
   "indicators": {
-    "ma5": 2261.0,
-    "ma20": 2217.5,
-    "ma60": 2224.81,
+    "ma5": 2231.0,
+    "ma20": 2209.75,
+    "ma60": 2221.3,
     "high_30": 2395.0,
     "low_30": 2000.0,
-    "bias_5": -5.35,
-    "bias_20": -3.49,
-    "bias_60": -3.81
+    "bias_5": -4.53,
+    "bias_20": -3.61,
+    "bias_60": -4.11
   },
   "institutional": {
-    "foreign_30d_net": -45608,
-    "trust_30d_net": -7121,
-    "dealers_30d_net": -5067,
-    "total_30d_net": -57796,
-    "foreign_consecutive_days": -3,
-    "trust_consecutive_days": -2,
-    "dealers_consecutive_days": -1,
-    "foreign_latest_net": -4970,
-    "trust_latest_net": -839,
-    "dealers_latest_net": -862,
-    "total_latest_net": -6671,
+    "foreign_30d_net": -46553,
+    "trust_30d_net": -7303,
+    "dealers_30d_net": -5207,
+    "total_30d_net": -59063,
+    "foreign_consecutive_days": -4,
+    "trust_consecutive_days": -3,
+    "dealers_consecutive_days": -2,
+    "foreign_latest_net": -945,
+    "trust_latest_net": -182,
+    "dealers_latest_net": -140,
+    "total_latest_net": -1267,
     "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 45,608 張，最新單日呈現連續 3 日賣超 (4,970 張)。本土投信近 30 日累計淨賣超 7,121 張，最新呈現連續 2 日賣超 (839 張)。三大法人近 30 日合計淨賣超 57,796 張（自營商累計淨額 -5,067 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
+    "analysis": "外資近 30 個營業日累計淨賣超 46,553 張，最新單日呈現連續 4 日賣超 (945 張)。本土投信近 30 日累計淨賣超 7,303 張，最新呈現連續 3 日賣超 (182 張)。三大法人近 30 日合計淨賣超 59,063 張（自營商累計淨額 -5,207 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }

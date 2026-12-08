@@ -1,6 +1,6 @@
 {
   "symbol": "0050",
-  "total_days": 26,
+  "total_days": 27,
   "history": [
     {
       "date": "2026-11-02",
@@ -287,31 +287,42 @@
       "dealers": -6909,
       "institutional_total": -46218,
       "ma60": 95.95
+    },
+    {
+      "date": "2026-12-08",
+      "close_price": 91.3,
+      "change": -0.35,
+      "volume": 124681365.0,
+      "foreign_investors": 2387,
+      "investment_trust": -744,
+      "dealers": -839,
+      "institutional_total": 804,
+      "ma60": 95.78
     }
   ],
   "indicators": {
-    "ma5": 96.49,
-    "ma20": 95.16,
-    "ma60": 95.95,
+    "ma5": 95.17,
+    "ma20": 94.74,
+    "ma60": 95.78,
     "high_30": 104.1,
     "low_30": 84.45,
-    "bias_5": -5.02,
-    "bias_20": -3.69,
-    "bias_60": -4.48
+    "bias_5": -4.07,
+    "bias_20": -3.63,
+    "bias_60": -4.68
   },
   "institutional": {
-    "foreign_30d_net": -397869,
-    "trust_30d_net": -132493,
-    "dealers_30d_net": -51101,
-    "total_30d_net": -581463,
-    "foreign_consecutive_days": -2,
-    "trust_consecutive_days": -2,
-    "dealers_consecutive_days": -4,
-    "foreign_latest_net": -28609,
-    "trust_latest_net": -10700,
-    "dealers_latest_net": -6909,
-    "total_latest_net": -46218,
-    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 397,869 張，最新單日呈現連續 2 日賣超 (28,609 張)。本土投信近 30 日累計淨賣超 132,493 張，最新呈現連續 2 日賣超 (10,700 張)。三大法人近 30 日合計淨賣超 581,463 張（自營商累計淨額 -51,101 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
+    "foreign_30d_net": -395482,
+    "trust_30d_net": -133237,
+    "dealers_30d_net": -51940,
+    "total_30d_net": -580659,
+    "foreign_consecutive_days": 1,
+    "trust_consecutive_days": -3,
+    "dealers_consecutive_days": -5,
+    "foreign_latest_net": 2387,
+    "trust_latest_net": -744,
+    "dealers_latest_net": -839,
+    "total_latest_net": 804,
+    "institutional_sentiment": "外資主導回補（投信高檔獲利調節）",
+    "analysis": "外資近 30 個營業日累計淨賣超 395,482 張，最新單日呈現連續 1 日買超 (2,387 張)。本土投信近 30 日累計淨賣超 133,237 張，最新呈現連續 3 日賣超 (744 張)。三大法人近 30 日合計淨賣超 580,659 張（自營商累計淨額 -51,940 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
   }
 }

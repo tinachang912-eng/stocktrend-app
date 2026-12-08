@@ -1,6 +1,6 @@
 {
   "symbol": "2303",
-  "total_days": 26,
+  "total_days": 27,
   "history": [
     {
       "date": "2026-11-02",
@@ -287,31 +287,42 @@
       "dealers": -2012,
       "institutional_total": -16486,
       "ma60": 94.75
+    },
+    {
+      "date": "2026-12-08",
+      "close_price": 88.9,
+      "change": 1.8,
+      "volume": 76383332.0,
+      "foreign_investors": 5523,
+      "investment_trust": -431,
+      "dealers": -548,
+      "institutional_total": 4544,
+      "ma60": 94.53
     }
   ],
   "indicators": {
-    "ma5": 92.2,
-    "ma20": 92.89,
-    "ma60": 94.75,
+    "ma5": 91.02,
+    "ma20": 92.31,
+    "ma60": 94.53,
     "high_30": 110.0,
     "low_30": 80.3,
-    "bias_5": -5.53,
-    "bias_20": -6.23,
-    "bias_60": -8.07
+    "bias_5": -2.33,
+    "bias_20": -3.69,
+    "bias_60": -5.96
   },
   "institutional": {
-    "foreign_30d_net": -71314,
-    "trust_30d_net": -14797,
-    "dealers_30d_net": -3114,
-    "total_30d_net": -89225,
-    "foreign_consecutive_days": -2,
-    "trust_consecutive_days": -4,
-    "dealers_consecutive_days": -2,
-    "foreign_latest_net": -10923,
-    "trust_latest_net": -3551,
-    "dealers_latest_net": -2012,
-    "total_latest_net": -16486,
-    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 71,314 張，最新單日呈現連續 2 日賣超 (10,923 張)。本土投信近 30 日累計淨賣超 14,797 張，最新呈現連續 4 日賣超 (3,551 張)。三大法人近 30 日合計淨賣超 89,225 張（自營商累計淨額 -3,114 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
+    "foreign_30d_net": -65791,
+    "trust_30d_net": -15228,
+    "dealers_30d_net": -3662,
+    "total_30d_net": -84681,
+    "foreign_consecutive_days": 1,
+    "trust_consecutive_days": -5,
+    "dealers_consecutive_days": -3,
+    "foreign_latest_net": 5523,
+    "trust_latest_net": -431,
+    "dealers_latest_net": -548,
+    "total_latest_net": 4544,
+    "institutional_sentiment": "外資主導回補（投信高檔獲利調節）",
+    "analysis": "外資近 30 個營業日累計淨賣超 65,791 張，最新單日呈現連續 1 日買超 (5,523 張)。本土投信近 30 日累計淨賣超 15,228 張，最新呈現連續 5 日賣超 (431 張)。三大法人近 30 日合計淨賣超 84,681 張（自營商累計淨額 -3,662 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
   }
 }

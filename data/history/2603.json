@@ -1,6 +1,6 @@
 {
   "symbol": "2603",
-  "total_days": 26,
+  "total_days": 27,
   "history": [
     {
       "date": "2026-11-02",
@@ -287,31 +287,42 @@
       "dealers": 46,
       "institutional_total": -412,
       "ma60": 255.4
+    },
+    {
+      "date": "2026-12-08",
+      "close_price": 259.5,
+      "change": -0.5,
+      "volume": 7858082.0,
+      "foreign_investors": -258,
+      "investment_trust": 159,
+      "dealers": 42,
+      "institutional_total": -57,
+      "ma60": 255.56
     }
   ],
   "indicators": {
-    "ma5": 261.2,
-    "ma20": 254.03,
-    "ma60": 255.4,
+    "ma5": 262.3,
+    "ma20": 254.22,
+    "ma60": 255.56,
     "high_30": 274.5,
     "low_30": 233.0,
-    "bias_5": -0.46,
-    "bias_20": 2.35,
-    "bias_60": 1.8
+    "bias_5": -1.07,
+    "bias_20": 2.08,
+    "bias_60": 1.54
   },
   "institutional": {
-    "foreign_30d_net": 5924,
-    "trust_30d_net": 3509,
-    "dealers_30d_net": 2621,
-    "total_30d_net": 12054,
-    "foreign_consecutive_days": -2,
-    "trust_consecutive_days": -2,
-    "dealers_consecutive_days": 6,
-    "foreign_latest_net": -205,
-    "trust_latest_net": -253,
-    "dealers_latest_net": 46,
-    "total_latest_net": -412,
-    "institutional_sentiment": "波段主力持續偏多布局",
-    "analysis": "外資近 30 個營業日累計淨買超 5,924 張，最新單日呈現連續 2 日賣超 (205 張)。本土投信近 30 日累計淨買超 3,509 張，最新呈現連續 2 日賣超 (253 張)。三大法人近 30 日合計淨買超 12,054 張（自營商累計淨額 +2,621 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
+    "foreign_30d_net": 5666,
+    "trust_30d_net": 3668,
+    "dealers_30d_net": 2663,
+    "total_30d_net": 11997,
+    "foreign_consecutive_days": -3,
+    "trust_consecutive_days": 1,
+    "dealers_consecutive_days": 7,
+    "foreign_latest_net": -258,
+    "trust_latest_net": 159,
+    "dealers_latest_net": 42,
+    "total_latest_net": -57,
+    "institutional_sentiment": "土洋對作（投信積極護盤承接）",
+    "analysis": "外資近 30 個營業日累計淨買超 5,666 張，最新單日呈現連續 3 日賣超 (258 張)。本土投信近 30 日累計淨買超 3,668 張，最新呈現連續 1 日買超 (159 張)。三大法人近 30 日合計淨買超 11,997 張（自營商累計淨額 +2,663 張）。呈現典型「土洋對作」格局，外資調節賣壓由內資投信逢低承接，短線震盪劇烈，宜以月線作為關鍵防守點。"
   }
 }
