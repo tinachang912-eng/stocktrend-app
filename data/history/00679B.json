@@ -1,6 +1,6 @@
 {
   "symbol": "00679B",
-  "total_days": 27,
+  "total_days": 28,
   "history": [
     {
       "date": "2026-11-02",
@@ -298,17 +298,28 @@
       "dealers": 0,
       "institutional_total": 0,
       "ma60": 26.4
+    },
+    {
+      "date": "2026-12-09",
+      "close_price": 26.35,
+      "change": -0.02,
+      "volume": 9629.0,
+      "foreign_investors": 0,
+      "investment_trust": 0,
+      "dealers": 0,
+      "institutional_total": 0,
+      "ma60": 26.4
     }
   ],
   "indicators": {
-    "ma5": 26.18,
+    "ma5": 26.24,
     "ma20": 26.3,
     "ma60": 26.4,
     "high_30": 26.99,
     "low_30": 26.04,
-    "bias_5": 0.73,
-    "bias_20": 0.27,
-    "bias_60": -0.11
+    "bias_5": 0.42,
+    "bias_20": 0.19,
+    "bias_60": -0.19
   },
   "institutional": {
     "foreign_30d_net": 5,

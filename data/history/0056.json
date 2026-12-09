@@ -1,6 +1,6 @@
 {
   "symbol": "0056",
-  "total_days": 27,
+  "total_days": 28,
   "history": [
     {
       "date": "2026-11-02",
@@ -298,31 +298,42 @@
       "dealers": -555,
       "institutional_total": -657,
       "ma60": 49.59
+    },
+    {
+      "date": "2026-12-09",
+      "close_price": 46.25,
+      "change": -0.25,
+      "volume": 28562918.0,
+      "foreign_investors": -1513,
+      "investment_trust": -451,
+      "dealers": 609,
+      "institutional_total": -1355,
+      "ma60": 49.47
     }
   ],
   "indicators": {
-    "ma5": 47.66,
-    "ma20": 48.56,
-    "ma60": 49.59,
+    "ma5": 47.31,
+    "ma20": 48.21,
+    "ma60": 49.47,
     "high_30": 55.75,
     "low_30": 44.31,
-    "bias_5": -2.43,
-    "bias_20": -4.24,
-    "bias_60": -6.23
+    "bias_5": -2.24,
+    "bias_20": -4.07,
+    "bias_60": -6.51
   },
   "institutional": {
-    "foreign_30d_net": -71038,
-    "trust_30d_net": -20472,
-    "dealers_30d_net": -13202,
-    "total_30d_net": -104712,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": -5,
-    "dealers_consecutive_days": -3,
-    "foreign_latest_net": 706,
-    "trust_latest_net": -808,
-    "dealers_latest_net": -555,
-    "total_latest_net": -657,
-    "institutional_sentiment": "外資主導回補（投信高檔獲利調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 71,038 張，最新單日呈現連續 1 日買超 (706 張)。本土投信近 30 日累計淨賣超 20,472 張，最新呈現連續 5 日賣超 (808 張)。三大法人近 30 日合計淨賣超 104,712 張（自營商累計淨額 -13,202 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
+    "foreign_30d_net": -72551,
+    "trust_30d_net": -20923,
+    "dealers_30d_net": -12593,
+    "total_30d_net": -106067,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -6,
+    "dealers_consecutive_days": 1,
+    "foreign_latest_net": -1513,
+    "trust_latest_net": -451,
+    "dealers_latest_net": 609,
+    "total_latest_net": -1355,
+    "institutional_sentiment": "波段主力籌碼持續外流",
+    "analysis": "外資近 30 個營業日累計淨賣超 72,551 張，最新單日呈現連續 1 日賣超 (1,513 張)。本土投信近 30 日累計淨賣超 20,923 張，最新呈現連續 6 日賣超 (451 張)。三大法人近 30 日合計淨賣超 106,067 張（自營商累計淨額 -12,593 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }

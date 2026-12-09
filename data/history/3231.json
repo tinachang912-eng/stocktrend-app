@@ -1,6 +1,6 @@
 {
   "symbol": "3231",
-  "total_days": 27,
+  "total_days": 28,
   "history": [
     {
       "date": "2026-11-02",
@@ -298,31 +298,42 @@
       "dealers": -100,
       "institutional_total": -279,
       "ma60": 164.33
+    },
+    {
+      "date": "2026-12-09",
+      "close_price": 155.5,
+      "change": -3.5,
+      "volume": 24470188.0,
+      "foreign_investors": -2260,
+      "investment_trust": -657,
+      "dealers": 156,
+      "institutional_total": -2761,
+      "ma60": 164.02
     }
   ],
   "indicators": {
-    "ma5": 162.4,
-    "ma20": 161.75,
-    "ma60": 164.33,
+    "ma5": 160.5,
+    "ma20": 160.8,
+    "ma60": 164.02,
     "high_30": 181.5,
     "low_30": 147.0,
-    "bias_5": -2.09,
-    "bias_20": -1.7,
-    "bias_60": -3.24
+    "bias_5": -3.12,
+    "bias_20": -3.3,
+    "bias_60": -5.19
   },
   "institutional": {
-    "foreign_30d_net": -20896,
-    "trust_30d_net": -7868,
-    "dealers_30d_net": -2167,
-    "total_30d_net": -30931,
-    "foreign_consecutive_days": -3,
-    "trust_consecutive_days": 1,
-    "dealers_consecutive_days": -2,
-    "foreign_latest_net": -191,
-    "trust_latest_net": 12,
-    "dealers_latest_net": -100,
-    "total_latest_net": -279,
-    "institutional_sentiment": "土洋對作（投信積極護盤承接）",
-    "analysis": "外資近 30 個營業日累計淨賣超 20,896 張，最新單日呈現連續 3 日賣超 (191 張)。本土投信近 30 日累計淨賣超 7,868 張，最新呈現連續 1 日買超 (12 張)。三大法人近 30 日合計淨賣超 30,931 張（自營商累計淨額 -2,167 張）。呈現典型「土洋對作」格局，外資調節賣壓由內資投信逢低承接，短線震盪劇烈，宜以月線作為關鍵防守點。"
+    "foreign_30d_net": -23156,
+    "trust_30d_net": -8525,
+    "dealers_30d_net": -2011,
+    "total_30d_net": -33692,
+    "foreign_consecutive_days": -4,
+    "trust_consecutive_days": -1,
+    "dealers_consecutive_days": 1,
+    "foreign_latest_net": -2260,
+    "trust_latest_net": -657,
+    "dealers_latest_net": 156,
+    "total_latest_net": -2761,
+    "institutional_sentiment": "波段主力籌碼持續外流",
+    "analysis": "外資近 30 個營業日累計淨賣超 23,156 張，最新單日呈現連續 4 日賣超 (2,260 張)。本土投信近 30 日累計淨賣超 8,525 張，最新呈現連續 1 日賣超 (657 張)。三大法人近 30 日合計淨賣超 33,692 張（自營商累計淨額 -2,011 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }

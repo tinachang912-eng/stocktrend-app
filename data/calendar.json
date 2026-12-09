@@ -1,8 +1,8 @@
 {
-  "taipei_time": "2026-12-09 04:40:37",
+  "taipei_time": "2026-12-10 07:34:36",
   "timezone": "Asia/Taipei",
   "is_today_trading_day": true,
-  "latest_expected_trading_date": "2026-12-08",
+  "latest_expected_trading_date": "2026-12-09",
   "official_holidays": [
     "2027-01-01",
     "2027-01-04",
