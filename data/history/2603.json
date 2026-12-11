@@ -1,6 +1,6 @@
 {
   "symbol": "2603",
-  "total_days": 28,
+  "total_days": 29,
   "history": [
     {
       "date": "2026-11-02",
@@ -309,31 +309,42 @@
       "dealers": 16,
       "institutional_total": 645,
       "ma60": 255.82
+    },
+    {
+      "date": "2026-12-10",
+      "close_price": 259.5,
+      "change": -3.5,
+      "volume": 6354624.0,
+      "foreign_investors": -482,
+      "investment_trust": 15,
+      "dealers": -95,
+      "institutional_total": -562,
+      "ma60": 255.95
     }
   ],
   "indicators": {
-    "ma5": 263.7,
-    "ma20": 254.5,
-    "ma60": 255.82,
+    "ma5": 261.7,
+    "ma20": 254.9,
+    "ma60": 255.95,
     "high_30": 274.5,
     "low_30": 233.0,
-    "bias_5": -0.27,
-    "bias_20": 3.34,
-    "bias_60": 2.81
+    "bias_5": -0.84,
+    "bias_20": 1.8,
+    "bias_60": 1.39
   },
   "institutional": {
-    "foreign_30d_net": 6005,
-    "trust_30d_net": 3958,
-    "dealers_30d_net": 2679,
-    "total_30d_net": 12642,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": 2,
-    "dealers_consecutive_days": 8,
-    "foreign_latest_net": 339,
-    "trust_latest_net": 290,
-    "dealers_latest_net": 16,
-    "total_latest_net": 645,
-    "institutional_sentiment": "三大法人同步買超（多方強烈共識）",
-    "analysis": "外資近 30 個營業日累計淨買超 6,005 張，最新單日呈現連續 1 日買超 (339 張)。本土投信近 30 日累計淨買超 3,958 張，最新呈現連續 2 日買超 (290 張)。三大法人近 30 日合計淨買超 12,642 張（自營商累計淨額 +2,679 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
+    "foreign_30d_net": 5523,
+    "trust_30d_net": 3973,
+    "dealers_30d_net": 2584,
+    "total_30d_net": 12080,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": 3,
+    "dealers_consecutive_days": -1,
+    "foreign_latest_net": -482,
+    "trust_latest_net": 15,
+    "dealers_latest_net": -95,
+    "total_latest_net": -562,
+    "institutional_sentiment": "土洋對作（投信積極護盤承接）",
+    "analysis": "外資近 30 個營業日累計淨買超 5,523 張，最新單日呈現連續 1 日賣超 (482 張)。本土投信近 30 日累計淨買超 3,973 張，最新呈現連續 3 日買超 (15 張)。三大法人近 30 日合計淨買超 12,080 張（自營商累計淨額 +2,584 張）。呈現典型「土洋對作」格局，外資調節賣壓由內資投信逢低承接，短線震盪劇烈，宜以月線作為關鍵防守點。"
   }
 }

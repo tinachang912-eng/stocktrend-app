@@ -1,6 +1,6 @@
 {
   "symbol": "2454",
-  "total_days": 28,
+  "total_days": 29,
   "history": [
     {
       "date": "2026-11-02",
@@ -309,31 +309,42 @@
       "dealers": -209,
       "institutional_total": -1771,
       "ma60": 3791.61
+    },
+    {
+      "date": "2026-12-10",
+      "close_price": 3795.0,
+      "change": 190.0,
+      "volume": 6572523.0,
+      "foreign_investors": 1076,
+      "investment_trust": 172,
+      "dealers": 153,
+      "institutional_total": 1401,
+      "ma60": 3791.72
     }
   ],
   "indicators": {
-    "ma5": 3790.0,
-    "ma20": 3820.5,
-    "ma60": 3791.61,
+    "ma5": 3750.0,
+    "ma20": 3817.75,
+    "ma60": 3791.72,
     "high_30": 4160.0,
     "low_30": 3350.0,
-    "bias_5": -4.88,
-    "bias_20": -5.64,
-    "bias_60": -4.92
+    "bias_5": 1.2,
+    "bias_20": -0.6,
+    "bias_60": 0.09
   },
   "institutional": {
-    "foreign_30d_net": -8764,
-    "trust_30d_net": -722,
-    "dealers_30d_net": 42,
-    "total_30d_net": -9444,
-    "foreign_consecutive_days": -1,
-    "trust_consecutive_days": -1,
-    "dealers_consecutive_days": -1,
-    "foreign_latest_net": -1182,
-    "trust_latest_net": -380,
-    "dealers_latest_net": -209,
-    "total_latest_net": -1771,
-    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
-    "analysis": "外資近 30 個營業日累計淨賣超 8,764 張，最新單日呈現連續 1 日賣超 (1,182 張)。本土投信近 30 日累計淨賣超 722 張，最新呈現連續 1 日賣超 (380 張)。三大法人近 30 日合計淨賣超 9,444 張（自營商累計淨額 +42 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
+    "foreign_30d_net": -7688,
+    "trust_30d_net": -550,
+    "dealers_30d_net": 195,
+    "total_30d_net": -8043,
+    "foreign_consecutive_days": 1,
+    "trust_consecutive_days": 1,
+    "dealers_consecutive_days": 1,
+    "foreign_latest_net": 1076,
+    "trust_latest_net": 172,
+    "dealers_latest_net": 153,
+    "total_latest_net": 1401,
+    "institutional_sentiment": "三大法人同步買超（多方強烈共識）",
+    "analysis": "外資近 30 個營業日累計淨賣超 7,688 張，最新單日呈現連續 1 日買超 (1,076 張)。本土投信近 30 日累計淨賣超 550 張，最新呈現連續 1 日買超 (172 張)。三大法人近 30 日合計淨賣超 8,043 張（自營商累計淨額 +195 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
   }
 }

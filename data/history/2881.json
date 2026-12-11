@@ -1,6 +1,6 @@
 {
   "symbol": "2881",
-  "total_days": 28,
+  "total_days": 29,
   "history": [
     {
       "date": "2026-11-02",
@@ -309,31 +309,42 @@
       "dealers": 204,
       "institutional_total": -73,
       "ma60": 144.25
+    },
+    {
+      "date": "2026-12-10",
+      "close_price": 123.0,
+      "change": 0.0,
+      "volume": 13606116.0,
+      "foreign_investors": 1086,
+      "investment_trust": 35,
+      "dealers": -244,
+      "institutional_total": 877,
+      "ma60": 143.52
     }
   ],
   "indicators": {
-    "ma5": 128.1,
-    "ma20": 140.07,
-    "ma60": 144.25,
+    "ma5": 125.5,
+    "ma20": 138.28,
+    "ma60": 143.52,
     "high_30": 161.5,
     "low_30": 123.0,
-    "bias_5": -3.98,
-    "bias_20": -12.19,
-    "bias_60": -14.73
+    "bias_5": -1.99,
+    "bias_20": -11.05,
+    "bias_60": -14.3
   },
   "institutional": {
-    "foreign_30d_net": -24054,
-    "trust_30d_net": -6927,
-    "dealers_30d_net": -2702,
-    "total_30d_net": -33683,
-    "foreign_consecutive_days": -6,
-    "trust_consecutive_days": 2,
-    "dealers_consecutive_days": 1,
-    "foreign_latest_net": -311,
-    "trust_latest_net": 34,
-    "dealers_latest_net": 204,
-    "total_latest_net": -73,
-    "institutional_sentiment": "土洋對作（投信積極護盤承接）",
-    "analysis": "外資近 30 個營業日累計淨賣超 24,054 張，最新單日呈現連續 6 日賣超 (311 張)。本土投信近 30 日累計淨賣超 6,927 張，最新呈現連續 2 日買超 (34 張)。三大法人近 30 日合計淨賣超 33,683 張（自營商累計淨額 -2,702 張）。呈現典型「土洋對作」格局，外資調節賣壓由內資投信逢低承接，短線震盪劇烈，宜以月線作為關鍵防守點。"
+    "foreign_30d_net": -22968,
+    "trust_30d_net": -6892,
+    "dealers_30d_net": -2946,
+    "total_30d_net": -32806,
+    "foreign_consecutive_days": 1,
+    "trust_consecutive_days": 3,
+    "dealers_consecutive_days": -1,
+    "foreign_latest_net": 1086,
+    "trust_latest_net": 35,
+    "dealers_latest_net": -244,
+    "total_latest_net": 877,
+    "institutional_sentiment": "波段主力籌碼持續外流",
+    "analysis": "外資近 30 個營業日累計淨賣超 22,968 張，最新單日呈現連續 1 日買超 (1,086 張)。本土投信近 30 日累計淨賣超 6,892 張，最新呈現連續 3 日買超 (35 張)。三大法人近 30 日合計淨賣超 32,806 張（自營商累計淨額 -2,946 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
   }
 }

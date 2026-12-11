@@ -1,6 +1,6 @@
 {
   "symbol": "2002",
-  "total_days": 28,
+  "total_days": 29,
   "history": [
     {
       "date": "2026-11-02",
@@ -309,31 +309,42 @@
       "dealers": -212,
       "institutional_total": 488,
       "ma60": 18.0
+    },
+    {
+      "date": "2026-12-10",
+      "close_price": 17.7,
+      "change": 0.15,
+      "volume": 21697329.0,
+      "foreign_investors": -348,
+      "investment_trust": -321,
+      "dealers": -206,
+      "institutional_total": -875,
+      "ma60": 17.99
     }
   ],
   "indicators": {
-    "ma5": 17.47,
-    "ma20": 17.63,
-    "ma60": 18.0,
+    "ma5": 17.48,
+    "ma20": 17.59,
+    "ma60": 17.99,
     "high_30": 19.4,
     "low_30": 16.85,
-    "bias_5": 0.46,
-    "bias_20": -0.45,
-    "bias_60": -2.5
+    "bias_5": 1.26,
+    "bias_20": 0.63,
+    "bias_60": -1.61
   },
   "institutional": {
-    "foreign_30d_net": -12023,
-    "trust_30d_net": 369,
-    "dealers_30d_net": 1971,
-    "total_30d_net": -9683,
-    "foreign_consecutive_days": 3,
-    "trust_consecutive_days": 2,
-    "dealers_consecutive_days": -1,
-    "foreign_latest_net": 424,
-    "trust_latest_net": 276,
-    "dealers_latest_net": -212,
-    "total_latest_net": 488,
-    "institutional_sentiment": "主力籌碼多空分歧（震盪洗盤）",
-    "analysis": "外資近 30 個營業日累計淨賣超 12,023 張，最新單日呈現連續 3 日買超 (424 張)。本土投信近 30 日累計淨買超 369 張，最新呈現連續 2 日買超 (276 張)。三大法人近 30 日合計淨賣超 9,683 張（自營商累計淨額 +1,971 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
+    "foreign_30d_net": -12371,
+    "trust_30d_net": 48,
+    "dealers_30d_net": 1765,
+    "total_30d_net": -10558,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -1,
+    "dealers_consecutive_days": -2,
+    "foreign_latest_net": -348,
+    "trust_latest_net": -321,
+    "dealers_latest_net": -206,
+    "total_latest_net": -875,
+    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
+    "analysis": "外資近 30 個營業日累計淨賣超 12,371 張，最新單日呈現連續 1 日賣超 (348 張)。本土投信近 30 日累計淨買超 48 張，最新呈現連續 1 日賣超 (321 張)。三大法人近 30 日合計淨賣超 10,558 張（自營商累計淨額 +1,765 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }
