@@ -1,6 +1,6 @@
 {
   "symbol": "00685L",
-  "total_days": 29,
+  "total_days": 30,
   "history": [
     {
       "date": "2026-11-02",
@@ -320,31 +320,42 @@
       "dealers": 11159,
       "institutional_total": 43513,
       "ma60": 8.9
+    },
+    {
+      "date": "2026-12-11",
+      "close_price": 6.98,
+      "change": -1.03,
+      "volume": 956131569.0,
+      "foreign_investors": -172868,
+      "investment_trust": -55991,
+      "dealers": -31724,
+      "institutional_total": -260583,
+      "ma60": 8.84
     }
   ],
   "indicators": {
-    "ma5": 8.13,
-    "ma20": 8.43,
-    "ma60": 8.9,
+    "ma5": 7.76,
+    "ma20": 8.26,
+    "ma60": 8.84,
     "high_30": 11.17,
     "low_30": 6.8,
-    "bias_5": -1.48,
-    "bias_20": -4.98,
-    "bias_60": -10.0
+    "bias_5": -10.05,
+    "bias_20": -15.5,
+    "bias_60": -21.04
   },
   "institutional": {
-    "foreign_30d_net": -910695,
-    "trust_30d_net": -264417,
-    "dealers_30d_net": -236748,
-    "total_30d_net": -1411860,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": 1,
-    "dealers_consecutive_days": 1,
-    "foreign_latest_net": 16571,
-    "trust_latest_net": 15783,
-    "dealers_latest_net": 11159,
-    "total_latest_net": 43513,
-    "institutional_sentiment": "三大法人同步買超（多方強烈共識）",
-    "analysis": "外資近 30 個營業日累計淨賣超 910,695 張，最新單日呈現連續 1 日買超 (16,571 張)。本土投信近 30 日累計淨賣超 264,417 張，最新呈現連續 1 日買超 (15,783 張)。三大法人近 30 日合計淨賣超 1,411,860 張（自營商累計淨額 -236,748 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
+    "foreign_30d_net": -1083563,
+    "trust_30d_net": -320408,
+    "dealers_30d_net": -268472,
+    "total_30d_net": -1672443,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -1,
+    "dealers_consecutive_days": -1,
+    "foreign_latest_net": -172868,
+    "trust_latest_net": -55991,
+    "dealers_latest_net": -31724,
+    "total_latest_net": -260583,
+    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
+    "analysis": "外資近 30 個營業日累計淨賣超 1,083,563 張，最新單日呈現連續 1 日賣超 (172,868 張)。本土投信近 30 日累計淨賣超 320,408 張，最新呈現連續 1 日賣超 (55,991 張)。三大法人近 30 日合計淨賣超 1,672,443 張（自營商累計淨額 -268,472 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }

@@ -1,6 +1,6 @@
 {
   "symbol": "2882",
-  "total_days": 29,
+  "total_days": 30,
   "history": [
     {
       "date": "2026-11-02",
@@ -320,31 +320,42 @@
       "dealers": -211,
       "institutional_total": 1575,
       "ma60": 104.91
+    },
+    {
+      "date": "2026-12-11",
+      "close_price": 93.1,
+      "change": -2.5,
+      "volume": 26620179.0,
+      "foreign_investors": -2964,
+      "investment_trust": -879,
+      "dealers": -388,
+      "institutional_total": -4231,
+      "ma60": 104.52
     }
   ],
   "indicators": {
-    "ma5": 95.0,
-    "ma20": 101.92,
-    "ma60": 104.91,
+    "ma5": 94.3,
+    "ma20": 100.85,
+    "ma60": 104.52,
     "high_30": 116.0,
-    "low_30": 93.6,
-    "bias_5": 0.63,
-    "bias_20": -6.2,
-    "bias_60": -8.87
+    "low_30": 93.1,
+    "bias_5": -1.27,
+    "bias_20": -7.68,
+    "bias_60": -10.93
   },
   "institutional": {
-    "foreign_30d_net": -23038,
-    "trust_30d_net": -3938,
-    "dealers_30d_net": -411,
-    "total_30d_net": -27387,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": 1,
-    "dealers_consecutive_days": -1,
-    "foreign_latest_net": 1518,
-    "trust_latest_net": 268,
-    "dealers_latest_net": -211,
-    "total_latest_net": 1575,
-    "institutional_sentiment": "波段主力籌碼持續外流",
-    "analysis": "外資近 30 個營業日累計淨賣超 23,038 張，最新單日呈現連續 1 日買超 (1,518 張)。本土投信近 30 日累計淨賣超 3,938 張，最新呈現連續 1 日買超 (268 張)。三大法人近 30 日合計淨賣超 27,387 張（自營商累計淨額 -411 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
+    "foreign_30d_net": -26002,
+    "trust_30d_net": -4817,
+    "dealers_30d_net": -799,
+    "total_30d_net": -31618,
+    "foreign_consecutive_days": -1,
+    "trust_consecutive_days": -1,
+    "dealers_consecutive_days": -2,
+    "foreign_latest_net": -2964,
+    "trust_latest_net": -879,
+    "dealers_latest_net": -388,
+    "total_latest_net": -4231,
+    "institutional_sentiment": "三大法人同步賣超（短線沉重調節）",
+    "analysis": "外資近 30 個營業日累計淨賣超 26,002 張，最新單日呈現連續 1 日賣超 (2,964 張)。本土投信近 30 日累計淨賣超 4,817 張，最新呈現連續 1 日賣超 (879 張)。三大法人近 30 日合計淨賣超 31,618 張（自營商累計淨額 -799 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
   }
 }

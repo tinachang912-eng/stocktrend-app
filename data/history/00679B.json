@@ -1,6 +1,6 @@
 {
   "symbol": "00679B",
-  "total_days": 29,
+  "total_days": 30,
   "history": [
     {
       "date": "2026-11-02",
@@ -320,31 +320,42 @@
       "dealers": 0,
       "institutional_total": 1,
       "ma60": 26.4
+    },
+    {
+      "date": "2026-12-11",
+      "close_price": 26.79,
+      "change": 0.25,
+      "volume": 38868.0,
+      "foreign_investors": 2,
+      "investment_trust": 2,
+      "dealers": 0,
+      "institutional_total": 4,
+      "ma60": 26.42
     }
   ],
   "indicators": {
-    "ma5": 26.33,
-    "ma20": 26.29,
-    "ma60": 26.4,
+    "ma5": 26.45,
+    "ma20": 26.33,
+    "ma60": 26.42,
     "high_30": 26.99,
     "low_30": 26.04,
-    "bias_5": 0.8,
-    "bias_20": 0.95,
-    "bias_60": 0.53
+    "bias_5": 1.29,
+    "bias_20": 1.75,
+    "bias_60": 1.4
   },
   "institutional": {
-    "foreign_30d_net": 6,
-    "trust_30d_net": 2,
+    "foreign_30d_net": 8,
+    "trust_30d_net": 4,
     "dealers_30d_net": 4,
-    "total_30d_net": 12,
-    "foreign_consecutive_days": 1,
-    "trust_consecutive_days": 0,
+    "total_30d_net": 16,
+    "foreign_consecutive_days": 2,
+    "trust_consecutive_days": 1,
     "dealers_consecutive_days": 0,
-    "foreign_latest_net": 1,
-    "trust_latest_net": 0,
+    "foreign_latest_net": 2,
+    "trust_latest_net": 2,
     "dealers_latest_net": 0,
-    "total_latest_net": 1,
+    "total_latest_net": 4,
     "institutional_sentiment": "波段主力持續偏多布局",
-    "analysis": "外資近 30 個營業日累計淨買超 6 張，最新單日呈現連續 1 日買超 (1 張)。本土投信近 30 日累計淨買超 2 張，最新呈現單日買賣平衡 (0 張)。三大法人近 30 日合計淨買超 12 張（自營商累計淨額 +4 張）。法人買賣力道互有消長，籌碼集中度適中，預期股價維持於均線區間震盪整理。"
+    "analysis": "外資近 30 個營業日累計淨買超 8 張，最新單日呈現連續 2 日買超 (2 張)。本土投信近 30 日累計淨買超 4 張，最新呈現連續 1 日買超 (2 張)。三大法人近 30 日合計淨買超 16 張（自營商累計淨額 +4 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
   }
 }
