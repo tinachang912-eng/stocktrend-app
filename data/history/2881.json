@@ -3,17 +3,6 @@
   "total_days": 30,
   "history": [
     {
-      "date": "2026-11-16",
-      "close_price": 152.0,
-      "change": -9.5,
-      "volume": 28511925.0,
-      "foreign_investors": -3818,
-      "investment_trust": -912,
-      "dealers": -942,
-      "institutional_total": -5672,
-      "ma60": 152.0
-    },
-    {
       "date": "2026-11-17",
       "close_price": 150.5,
       "change": -1.5,
@@ -22,7 +11,7 @@
       "investment_trust": -842,
       "dealers": -240,
       "institutional_total": -3633,
-      "ma60": 151.25
+      "ma60": 150.5
     },
     {
       "date": "2026-11-18",
@@ -33,7 +22,7 @@
       "investment_trust": -508,
       "dealers": 240,
       "institutional_total": -2283,
-      "ma60": 150.5
+      "ma60": 149.75
     },
     {
       "date": "2026-11-19",
@@ -44,7 +33,7 @@
       "investment_trust": -720,
       "dealers": -138,
       "institutional_total": -2098,
-      "ma60": 149.88
+      "ma60": 149.17
     },
     {
       "date": "2026-11-20",
@@ -55,7 +44,7 @@
       "investment_trust": -2133,
       "dealers": -1008,
       "institutional_total": -9706,
-      "ma60": 147.2
+      "ma60": 146.0
     },
     {
       "date": "2026-11-23",
@@ -66,7 +55,7 @@
       "investment_trust": -1788,
       "dealers": -61,
       "institutional_total": -6687,
-      "ma60": 144.42
+      "ma60": 142.9
     },
     {
       "date": "2026-11-24",
@@ -77,7 +66,7 @@
       "investment_trust": 1373,
       "dealers": 1202,
       "institutional_total": 7619,
-      "ma60": 144.29
+      "ma60": 143.0
     },
     {
       "date": "2026-11-25",
@@ -88,7 +77,7 @@
       "investment_trust": -2194,
       "dealers": -1318,
       "institutional_total": -8643,
-      "ma60": 142.81
+      "ma60": 141.5
     },
     {
       "date": "2026-11-26",
@@ -99,7 +88,7 @@
       "investment_trust": 1416,
       "dealers": 828,
       "institutional_total": 4491,
-      "ma60": 142.33
+      "ma60": 141.12
     },
     {
       "date": "2026-11-27",
@@ -110,7 +99,7 @@
       "investment_trust": 24,
       "dealers": -40,
       "institutional_total": 1370,
-      "ma60": 142.1
+      "ma60": 141.0
     },
     {
       "date": "2026-11-30",
@@ -121,7 +110,7 @@
       "investment_trust": 1879,
       "dealers": -78,
       "institutional_total": 2844,
-      "ma60": 142.0
+      "ma60": 141.0
     },
     {
       "date": "2026-12-01",
@@ -132,7 +121,7 @@
       "investment_trust": -336,
       "dealers": 368,
       "institutional_total": 1196,
-      "ma60": 141.88
+      "ma60": 140.95
     },
     {
       "date": "2026-12-02",
@@ -143,7 +132,7 @@
       "investment_trust": -423,
       "dealers": -344,
       "institutional_total": -977,
-      "ma60": 141.58
+      "ma60": 140.71
     },
     {
       "date": "2026-12-03",
@@ -154,7 +143,7 @@
       "investment_trust": -253,
       "dealers": -313,
       "institutional_total": -1460,
-      "ma60": 141.18
+      "ma60": 140.35
     },
     {
       "date": "2026-12-04",
@@ -165,7 +154,7 @@
       "investment_trust": -538,
       "dealers": -766,
       "institutional_total": -3778,
-      "ma60": 140.47
+      "ma60": 139.64
     },
     {
       "date": "2026-12-07",
@@ -176,7 +165,7 @@
       "investment_trust": -593,
       "dealers": 157,
       "institutional_total": -2719,
-      "ma60": 139.53
+      "ma60": 138.7
     },
     {
       "date": "2026-12-08",
@@ -187,7 +176,7 @@
       "investment_trust": 123,
       "dealers": -131,
       "institutional_total": -575,
-      "ma60": 138.71
+      "ma60": 137.88
     },
     {
       "date": "2026-12-09",
@@ -198,7 +187,7 @@
       "investment_trust": 34,
       "dealers": 204,
       "institutional_total": -73,
-      "ma60": 137.83
+      "ma60": 137.0
     },
     {
       "date": "2026-12-10",
@@ -209,7 +198,7 @@
       "investment_trust": 35,
       "dealers": -244,
       "institutional_total": 877,
-      "ma60": 137.05
+      "ma60": 136.22
     },
     {
       "date": "2026-12-11",
@@ -220,7 +209,7 @@
       "investment_trust": -465,
       "dealers": 9,
       "institutional_total": -2818,
-      "ma60": 136.12
+      "ma60": 135.29
     },
     {
       "date": "2026-12-14",
@@ -231,7 +220,7 @@
       "investment_trust": 641,
       "dealers": -11,
       "institutional_total": 1791,
-      "ma60": 135.38
+      "ma60": 134.55
     },
     {
       "date": "2026-12-15",
@@ -242,7 +231,7 @@
       "investment_trust": -608,
       "dealers": -560,
       "institutional_total": -3508,
-      "ma60": 134.57
+      "ma60": 133.74
     },
     {
       "date": "2026-12-16",
@@ -253,7 +242,7 @@
       "investment_trust": 1051,
       "dealers": -28,
       "institutional_total": 6023,
-      "ma60": 134.04
+      "ma60": 133.23
     },
     {
       "date": "2026-12-17",
@@ -264,7 +253,7 @@
       "investment_trust": 1077,
       "dealers": 570,
       "institutional_total": 6391,
-      "ma60": 133.9
+      "ma60": 133.11
     },
     {
       "date": "2026-12-18",
@@ -275,7 +264,7 @@
       "investment_trust": -735,
       "dealers": -112,
       "institutional_total": -1168,
-      "ma60": 133.68
+      "ma60": 132.92
     },
     {
       "date": "2026-12-21",
@@ -286,7 +275,7 @@
       "investment_trust": 26,
       "dealers": 34,
       "institutional_total": -816,
-      "ma60": 133.52
+      "ma60": 132.78
     },
     {
       "date": "2026-12-22",
@@ -297,7 +286,7 @@
       "investment_trust": -89,
       "dealers": -316,
       "institutional_total": -712,
-      "ma60": 133.31
+      "ma60": 132.6
     },
     {
       "date": "2026-12-23",
@@ -308,7 +297,7 @@
       "investment_trust": -489,
       "dealers": 287,
       "institutional_total": -816,
-      "ma60": 133.04
+      "ma60": 132.33
     },
     {
       "date": "2026-12-24",
@@ -319,7 +308,7 @@
       "investment_trust": -422,
       "dealers": 131,
       "institutional_total": -1625,
-      "ma60": 132.74
+      "ma60": 132.05
     },
     {
       "date": "2026-12-28",
@@ -330,32 +319,43 @@
       "investment_trust": -280,
       "dealers": 351,
       "institutional_total": -1468,
-      "ma60": 132.4
+      "ma60": 131.72
+    },
+    {
+      "date": "2026-12-29",
+      "close_price": 126.5,
+      "change": 4.0,
+      "volume": 7813201.0,
+      "foreign_investors": 1158,
+      "investment_trust": 318,
+      "dealers": 297,
+      "institutional_total": 1773,
+      "ma60": 131.55
     }
   ],
   "indicators": {
-    "ma5": 126.0,
-    "ma20": 127.55,
-    "ma60": 132.4,
-    "high_30": 152.0,
+    "ma5": 125.4,
+    "ma20": 126.83,
+    "ma60": 131.55,
+    "high_30": 150.5,
     "low_30": 117.5,
-    "bias_5": -2.78,
-    "bias_20": -3.96,
-    "bias_60": -7.48
+    "bias_5": 0.88,
+    "bias_20": -0.26,
+    "bias_60": -3.84
   },
   "institutional": {
-    "foreign_30d_net": -19715,
-    "trust_30d_net": -6649,
-    "dealers_30d_net": -2269,
-    "total_30d_net": -28633,
-    "foreign_consecutive_days": -6,
-    "trust_consecutive_days": -4,
-    "dealers_consecutive_days": 3,
-    "foreign_latest_net": -1539,
-    "trust_latest_net": -280,
-    "dealers_latest_net": 351,
-    "total_latest_net": -1468,
-    "institutional_sentiment": "波段主力籌碼持續外流",
-    "analysis": "外資近 30 個營業日累計淨賣超 19,715 張，最新單日呈現連續 6 日賣超 (1,539 張)。本土投信近 30 日累計淨賣超 6,649 張，最新呈現連續 4 日賣超 (280 張)。三大法人近 30 日合計淨賣超 28,633 張（自營商累計淨額 -2,269 張）。外資與投信同步調節持股，短線籌碼面承受實質賣壓，建議提高防守警覺，嚴控資金水位。"
+    "foreign_30d_net": -14739,
+    "trust_30d_net": -5419,
+    "dealers_30d_net": -1030,
+    "total_30d_net": -21188,
+    "foreign_consecutive_days": 1,
+    "trust_consecutive_days": 1,
+    "dealers_consecutive_days": 4,
+    "foreign_latest_net": 1158,
+    "trust_latest_net": 318,
+    "dealers_latest_net": 297,
+    "total_latest_net": 1773,
+    "institutional_sentiment": "三大法人同步買超（多方強烈共識）",
+    "analysis": "外資近 30 個營業日累計淨賣超 14,739 張，最新單日呈現連續 1 日買超 (1,158 張)。本土投信近 30 日累計淨賣超 5,419 張，最新呈現連續 1 日買超 (318 張)。三大法人近 30 日合計淨賣超 21,188 張（自營商累計淨額 -1,030 張）。外資與投信形成同步買超共識，主力鎖碼推升意願強烈，有利於延續短期均線多頭架構。"
   }
 }
